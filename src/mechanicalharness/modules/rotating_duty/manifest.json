@@ -1,0 +1,15 @@
+{
+  "id": "rotating-duty",
+  "version": "1.0.0",
+  "title": "Duty of pumps and fans (MEC-MC-01)",
+  "question": "Which hydraulic and shaft power does every pump and fan need for its flow and head or pressure, and which motor rating drives it?",
+  "covers": "pumps on head (m of the pumped fluid) and fans on total pressure (Pa) at their duty point; efficiencies, motor margin and the list of motor ratings declared by the project",
+  "entry_point": "mechanicalharness.modules.rotating_duty.module:RotatingDutyModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Equipos_rotantes", "MEC-MC-01_Potencia_de_bombas_y_ventiladores"],
+    "en": ["01_Rotating_Equipment", "MEC-MC-01_Pump_and_Fan_Duty"]
+  },
+  "requires": [],
+  "publishes": ["mechanical.rotating_duty"]
+}

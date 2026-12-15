@@ -1,0 +1,83 @@
+{
+ "title": "Inputs of rotating-duty",
+ "type": "object",
+ "properties": {
+  "machines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "density_kg_m3": {
+      "type": "number"
+     },
+     "efficiency": {
+      "type": "number"
+     },
+     "efficiency_source": {
+      "type": "string"
+     },
+     "flow_m3_h": {
+      "type": "number"
+     },
+     "head_m": {
+      "type": "number"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "pressure_pa": {
+      "type": "number"
+     },
+     "service": {
+      "type": "string"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "density_kg_m3",
+     "efficiency",
+     "efficiency_source",
+     "flow_m3_h",
+     "kind",
+     "service",
+     "tag"
+    ]
+   }
+  },
+  "motor": {
+   "type": "object",
+   "properties": {
+    "margin": {
+     "type": "number"
+    },
+    "margin_source": {
+     "type": "string"
+    },
+    "ratings_kw": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "ratings_source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "margin",
+    "margin_source",
+    "ratings_kw",
+    "ratings_source"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "machines",
+  "motor"
+ ],
+ "additionalProperties": false
+}

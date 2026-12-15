@@ -1,0 +1,9 @@
+{
+ "header": "| **Equipo** | **Tipo y servicio** | **Caudal (m³/h)** | **Altura o presión** | **Rendimiento (%)** | **Potencia hidráulica (kW)** | **Potencia al eje (kW)** | **Potencia requerida (kW)** | **Motor (kW)** |",
+ "kinds": {"pump": "bomba", "fan": "ventilador"},
+ "no_rating": "sin motor en la lista",
+ "matters": {
+  "no_rating": "Ningún motor de la lista declarada alcanza la potencia requerida de {tags} (el mayor es de {largest} kW): hace falta ampliar la lista o revisar el punto de trabajo.",
+  "curves": "El punto de trabajo y el rendimiento se verifican con la curva del equipo elegido; la selección del modelo, el NPSH de las bombas y la curva del sistema no forman parte de este cálculo."
+ }
+}

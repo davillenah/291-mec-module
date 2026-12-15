@@ -1,0 +1,13 @@
+{
+ "machines": [
+  {"tag": "P-101", "kind": "pump", "service": "agua de refrigeración", "flow_m3_h": 60, "density_kg_m3": 998, "head_m": 32, "efficiency": 0.72, "efficiency_source": "curva del fabricante (valor ficticio del ejemplo)"},
+  {"tag": "P-102", "kind": "pump", "service": "agua de servicio", "flow_m3_h": 12, "density_kg_m3": 998, "head_m": 45, "efficiency": 0.58, "efficiency_source": "curva del fabricante (valor ficticio del ejemplo)"},
+  {"tag": "V-201", "kind": "fan", "service": "extracción de la sala de bombas", "flow_m3_h": 9000, "density_kg_m3": 1.2, "pressure_pa": 450, "efficiency": 0.65, "efficiency_source": "curva del fabricante (valor ficticio del ejemplo)"}
+ ],
+ "motor": {
+  "margin": 1.15,
+  "margin_source": "criterio de diseño del ejemplo",
+  "ratings_kw": [0.75, 1.1, 1.5, 2.2, 3, 4, 5.5, 7.5, 11, 15, 18.5, 22],
+  "ratings_source": "lista de potencias normalizadas del proveedor (ficticia del ejemplo)"
+ }
+}

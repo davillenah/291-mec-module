@@ -1,0 +1,9 @@
+{
+ "header": "| **Machine** | **Kind and service** | **Flow (m³/h)** | **Head or pressure** | **Efficiency (%)** | **Hydraulic power (kW)** | **Shaft power (kW)** | **Required power (kW)** | **Motor (kW)** |",
+ "kinds": {"pump": "pump", "fan": "fan"},
+ "no_rating": "no motor in the list",
+ "matters": {
+  "no_rating": "No motor of the declared list reaches the required power of {tags} (the largest is {largest} kW): the list must grow or the duty point be reviewed.",
+  "curves": "The duty point and the efficiency are checked against the curve of the chosen machine; the choice of the model, the NPSH of the pumps and the system curve are not part of this calculation."
+ }
+}

@@ -1,5 +1,5 @@
 # EP-002 Rotating equipment
-Harness: `291-mec-module` · Priority: 1 · Status: open
+Harness: `291-mec-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Select pumps, fans and compressors for their duty.
@@ -13,7 +13,7 @@ What belongs to another harness: it is reached only through the communication co
 
 ## Stories
 - [ ] Research of the discipline.
-- [ ] `pump-selection` module.
+- [x] `rotating-duty` module, the power part of `pump-selection` for pumps and fans (CHG-001 keeps what is open).
 - [ ] `compressor-selection` module.
 
 ## Source in EPC-291

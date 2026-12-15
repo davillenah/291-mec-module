@@ -1,0 +1,11 @@
+{
+ "id": "example-plant-utilities",
+ "discipline": "mechanical",
+ "system_type": "industrial",
+ "modules": [
+  "rotating-duty"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}
